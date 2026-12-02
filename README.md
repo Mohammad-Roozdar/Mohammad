@@ -5,7 +5,7 @@
 -->
 
 <div align="center">
-  <img src="hero.svg" width="100%" alt="Mohammad Roozdar — Backend Developer" />
+  <img src="./assets/hero.svg" width="100%" alt="Mohammad Roozdar — Backend Developer" />
   <br />
   <a href="https://github.com/Mohammad-Roozdar">GITHUB PROFILE</a>
   &nbsp; • &nbsp;
@@ -34,7 +34,7 @@ I enjoy building the logic behind applications: server-side systems, practical d
 ## `02 / TECH STACK`
 
 <div align="center">
-  <img src="stack.svg" width="100%" alt="C, C++, C sharp, Pawn, PHP, PocketMine-MP, Git and GitHub" />
+  <img src="./assets/stack.svg" width="100%" alt="C, C++, C sharp, Pawn, PHP, PocketMine-MP, Git and GitHub" />
 </div>
 
 ## `03 / FEATURED BUILD`
@@ -91,7 +91,7 @@ int main() {
 ---
 
 <div align="center">
-  <img src="footer.svg" width="100%" alt="Build. Learn. Repeat." />
+  <img src="./assets/footer.svg" width="100%" alt="Build. Learn. Repeat." />
   <br />
   <sub>Crafted with code by <a href="https://github.com/Mohammad-Roozdar">Mohammad Roozdar</a>.</sub>
 </div>
