@@ -1,18 +1,18 @@
 # ⚡ SYSTEM ONLINE — BACKEND DEVELOPER
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,50:111827,100:00F7FF&text=SYSTEM%20ONLINE&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20C%20FAMILY%20%7C%20PAWN&descAlignY=58&descSize=16" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,50:111827,100:00F7FF&text=SYSTEM%20ONLINE&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20C%20FAMILY%20%7C%20PAWN&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:050505,50:111827,100:00F7FF\&text=SYSTEM%20ONLINE\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=38\&desc=BACKEND%20DEVELOPER%20%7C%20C%20FAMILY%20%7C%20PAWN\&descAlignY=58\&descSize=16)" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=750&lines=HELLO%2C+WORLD!;BACKEND+ENGINEER;C+FAMILY+ENTHUSIAST;PAWN+DEVELOPER;TURNING+IDEAS+INTO+CODE" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=750&lines=HELLO%2C+WORLD!;BACKEND+ENGINEER;C+FAMILY+ENTHUSIAST;PAWN+DEVELOPER;TURNING+IDEAS+INTO+CODE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=25\&duration=2500\&pause=700\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=HELLO%2C+WORLD!;BACKEND+ENGINEER;C+FAMILY+ENTHUSIAST;PAWN+DEVELOPER;TURNING+IDEAS+INTO+CODE)" />
 
-<br/>
+\<br/>
 
-<img src="https://img.shields.io/badge/ROLE-BACKEND%20DEVELOPER-00F7FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-C%20FAMILY-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LANGUAGE-PAWN-111111?style=for-the-badge"/>
+\<img src="[https://img.shields.io/badge/ROLE-BACKEND%20DEVELOPER-00F7FF?style=for-the-badge](https://img.shields.io/badge/ROLE-BACKEND%20DEVELOPER-00F7FF?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/FOCUS-C%20FAMILY-8A2BE2?style=for-the-badge](https://img.shields.io/badge/FOCUS-C%20FAMILY-8A2BE2?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LANGUAGE-PAWN-111111?style=for-the-badge](https://img.shields.io/badge/LANGUAGE-PAWN-111111?style=for-the-badge)"/>
 
-</div>
+\</div>
 
 ---
 
@@ -35,21 +35,19 @@
 
 ## `> CORE EXPERTISE`
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,php,python&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=c,cpp,cs,php,python&theme=dark](https://skillicons.dev/icons?i=c,cpp,cs,php,python\&theme=dark)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,nodejs,git,github,vscode,visualstudio&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite,nodejs,git,github,vscode,visualstudio&theme=dark](https://skillicons.dev/icons?i=mysql,sqlite,nodejs,git,github,vscode,visualstudio\&theme=dark)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/PAWN-00F7FF?style=for-the-badge&logoColor=black"/>
-<img src="https://img.shields.io/badge/BACKEND-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SYSTEMS-111111?style=for-the-badge"/>
+\<img src="[https://img.shields.io/badge/PAWN-00F7FF?style=for-the-badge&logoColor=black](https://img.shields.io/badge/PAWN-00F7FF?style=for-the-badge\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/BACKEND-8A2BE2?style=for-the-badge](https://img.shields.io/badge/BACKEND-8A2BE2?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/SYSTEMS-111111?style=for-the-badge](https://img.shields.io/badge/SYSTEMS-111111?style=for-the-badge)"/>
 
-</div>
+\</div>
 
 ---
 
@@ -91,50 +89,48 @@ int main() {
 
 ## `> GITHUB ANALYTICS`
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=050505&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Mohammad-Roozdar&show_icons=true&hide_border=true&bg_color=050505&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=Mohammad-Roozdar\&show_icons=true\&hide_border=true\&bg_color=050505\&title_color=00F7FF\&icon_color=8A2BE2\&text_color=FFFFFF)" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=050505&title_color=00F7FF&text_color=FFFFFF" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Roozdar&layout=compact&hide_border=true&bg_color=050505&title_color=00F7FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Roozdar\&layout=compact\&hide_border=true\&bg_color=050505\&title_color=00F7FF\&text_color=FFFFFF)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=050505&stroke=00F7FF&ring=8A2BE2&fire=FF00FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+\<img width="80%" src="[https://streak-stats.demolab.com?user=Mohammad-Roozdar&hide_border=true&background=050505&stroke=00F7FF&ring=8A2BE2&fire=FF00FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=Mohammad-Roozdar\&hide_border=true\&background=050505\&stroke=00F7FF\&ring=8A2BE2\&fire=FF00FF\&currStreakLabel=00F7FF\&sideLabels=FFFFFF\&dates=888888\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" />
 
-</div>
+\</div>
 
 ---
 
 ## `> CONTRIBUTION ACTIVITY`
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050505&color=00F7FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true" />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Mohammad-Roozdar&bg_color=050505&color=00F7FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Mohammad-Roozdar\&bg_color=050505\&color=00F7FF\&line=8A2BE2\&point=FFFFFF\&area=true\&hide_border=true)" />
 
-</div>
+\</div>
 
 ---
 
 ## `> CONNECT`
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00F7FF"/>
-</a>
+\<a href="[https://github.com/Mohammad-Roozdar](https://github.com/Mohammad-Roozdar)"> \<img src="[https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00F7FF](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge\&logo=github\&logoColor=00F7FF)"/> \</a>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=THINK+IN+CODE.;BUILD+WITH+PASSION.;NEVER+STOP+LEARNING." />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=THINK+IN+CODE.;BUILD+WITH+PASSION.;NEVER+STOP+LEARNING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=18\&duration=3000\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=650\&lines=THINK+IN+CODE.;BUILD+WITH+PASSION.;NEVER+STOP+LEARNING)." />
 
-<br/>
+\<br/>
 
 **`[ SYSTEM STATUS: ONLINE ]`**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:111827,100:050505&height=120&section=footer" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:111827,100:050505&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F7FF,50:111827,100:050505\&height=120\&section=footer)" />
 
-</div>
+\</div>
