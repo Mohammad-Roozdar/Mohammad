@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+  <title id="title">Build. Learn. Repeat.</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#07111d"/><stop offset=".5" stop-color="#14152b"/><stop offset="1" stop-color="#080e19"/></linearGradient><linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#b45cff"/></linearGradient></defs>
+  <rect width="1200" height="150" rx="22" fill="url(#bg)"/>
+  <path d="M0 2H1200" stroke="url(#neon)" stroke-width="3"/>
+  <path d="M55 34H210L230 54H320M1145 115H1000L980 95H880" fill="none" stroke="#4e6d9a" stroke-width="1.5" opacity=".6"/>
+  <text x="600" y="70" text-anchor="middle" fill="#eef7ff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="800" letter-spacing="5">BUILD. LEARN. REPEAT.</text>
+  <text x="600" y="105" text-anchor="middle" fill="url(#neon)" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3">LESS TALK  /  MORE SHIPPING</text>
+  <rect x="1" y="1" width="1198" height="148" rx="21" fill="none" stroke="#385171"/>
+</svg>
