@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammad Roozdar — Backend Developer</title>
+  <desc id="desc">A dark cyberpunk banner with cyan and violet neon accents, terminal motifs, and backend developer branding.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset=".55" stop-color="#10152a"/><stop offset="1" stop-color="#090d18"/></linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset=".52" stop-color="#5b8cff"/><stop offset="1" stop-color="#b45cff"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121e33" stop-opacity=".96"/><stop offset="1" stop-color="#17132b" stop-opacity=".94"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#91a8d7" stroke-opacity=".09" stroke-width="1"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="1200" height="390" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="26" fill="url(#grid)"/>
+  <circle cx="1040" cy="50" r="160" fill="#00d9ff" opacity=".12" filter="url(#soft)"/>
+  <circle cx="910" cy="350" r="170" fill="#9b4dff" opacity=".14" filter="url(#soft)"/>
+  <path d="M0 310H230L265 275H440M1200 90H1030L995 125H900" fill="none" stroke="url(#neon)" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M0 326H210L245 291H405M1200 74H1048L1010 112H920" fill="none" stroke="#00e5ff" stroke-opacity=".18" stroke-width="1"/>
+  <g opacity=".62" fill="none" stroke="url(#neon)" stroke-width="1.5">
+    <path d="M770 0V70L810 110H900"/><path d="M1200 250H1090L1040 300H940"/><path d="M670 390V350L710 310H790"/>
+    <circle cx="900" cy="110" r="4" fill="#00e5ff"/><circle cx="940" cy="300" r="4" fill="#b45cff"/><circle cx="790" cy="310" r="4" fill="#5b8cff"/>
+  </g>
+  <g transform="translate(66 58)">
+    <rect x="0" y="0" width="164" height="30" rx="15" fill="#0c2432" stroke="#00e5ff" stroke-opacity=".7"/>
+    <circle cx="17" cy="15" r="4" fill="#3dffb2"/>
+    <text x="31" y="20" fill="#8df7ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">SYSTEM ONLINE</text>
+    <text x="0" y="112" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">MOHAMMAD</text>
+    <text x="0" y="174" fill="url(#neon)" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">ROOZDAR<span fill="#f4f8ff">.</span></text>
+    <rect x="2" y="197" width="410" height="3" rx="2" fill="url(#neon)"/>
+    <text x="2" y="234" fill="#dbe8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" letter-spacing="2">BACKEND DEVELOPER</text>
+    <text x="2" y="266" fill="#8294b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.6">C FAMILY  /  PAWN  /  PHP  /  POCKETMINE</text>
+  </g>
+  <g transform="translate(830 92)">
+    <rect width="300" height="210" rx="17" fill="url(#panel)" stroke="#5a80b8" stroke-opacity=".6"/>
+    <path d="M0 44H300" stroke="#526789" stroke-opacity=".45"/>
+    <circle cx="22" cy="22" r="5" fill="#ff6b83"/><circle cx="42" cy="22" r="5" fill="#ffc65c"/><circle cx="62" cy="22" r="5" fill="#42e6a4"/>
+    <text x="86" y="27" fill="#8094b8" font-family="ui-monospace, monospace" font-size="11">developer@github:~</text>
+    <text x="23" y="82" fill="#71eaff" font-family="ui-monospace, monospace" font-size="14">$ whoami</text>
+    <text x="23" y="112" fill="#f1f5ff" font-family="ui-monospace, monospace" font-size="16" font-weight="700">Mohammad Roozdar</text>
+    <text x="23" y="143" fill="#aab9d5" font-family="ui-monospace, monospace" font-size="13">building reliable systems</text>
+    <text x="23" y="170" fill="#aab9d5" font-family="ui-monospace, monospace" font-size="13">one commit at a time</text>
+    <rect x="23" y="185" width="8" height="12" fill="#00e5ff" filter="url(#glow)"/>
+  </g>
+  <g fill="#9ab0d5" opacity=".45"><circle cx="734" cy="72" r="2"/><circle cx="758" cy="92" r="2"/><circle cx="790" cy="62" r="2"/><circle cx="1148" cy="330" r="2"/><circle cx="1118" cy="350" r="2"/><circle cx="1080" cy="332" r="2"/></g>
+  <rect x="1" y="1" width="1198" height="388" rx="25" fill="none" stroke="url(#neon)" stroke-opacity=".52" stroke-width="2"/>
+</svg>
